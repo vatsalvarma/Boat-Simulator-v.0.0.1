@@ -10,6 +10,9 @@ vist:https://vatsalvarma.github.io/Boat-Simulator-v.0.0.1/
 <img width="1917" height="852" alt="image" src="https://github.com/user-attachments/assets/591d8435-add9-47ad-b81a-775ff667a7cb" />
 
 ---
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/2812bfe7-6371-498e-834b-926ba8d22f52" />
+
+---
 <img width="1917" height="861" alt="image" src="https://github.com/user-attachments/assets/283212fb-bd67-4a4c-8252-ba6e26ae3dee" />
 
 ---
